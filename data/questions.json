@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is a repository?",
+    "options": {
+      "a": "A project folder with its history",
+      "b": "A type of computer",
+      "c": "A paid GitHub plan"
+    },
+    "answer": "a",
+    "why": "It holds the files and every saved version of them."
+  },
+  {
+    "question": "What does it mean to clone a repository?",
+    "options": {
+      "a": "Delete it from GitHub",
+      "b": "Copy it to your computer",
+      "c": "Rename it"
+    },
+    "answer": "b",
+    "why": "You get the files and their full history."
+  },
+  {
+    "question": "Which file should you read first?",
+    "options": {
+      "a": "LICENSE",
+      "b": "requirements.txt",
+      "c": "README"
+    },
+    "answer": "c",
+    "why": "It says what the project does and how to start it."
+  },
+  {
+    "question": "What does git status show?",
+    "options": {
+      "a": "What you have changed",
+      "b": "Your internet speed",
+      "c": "Your GitHub password"
+    },
+    "answer": "a",
+    "why": "It lists files that differ from the last saved version."
+  },
+  {
+    "question": "What does git pull do?",
+    "options": {
+      "a": "Uploads your changes",
+      "b": "Deletes your copy",
+      "c": "Gets the newest changes"
+    },
+    "answer": "c",
+    "why": "It brings updates from GitHub to your copy."
+  }
+]
